@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bv0sf7vbsdhe7"]
+
+[ext_resource type="Shader" uid="uid://ctoeyc1sga771" path="res://src/multimesh_custom4.gdshader" id="1_8o1ex"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_8o1ex")
